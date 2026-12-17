@@ -1,0 +1,29 @@
+name: Open-weight confirmation run (CPU)
+on:
+  workflow_dispatch: {}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Qwen2.5-1.5B-Instruct GGUF (q4_k_m)
+        run: |
+          curl -sL -o qwen15b.gguf "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+      - name: Build llama.cpp (CPU)
+        run: |
+          git clone --depth 1 https://github.com/ggml-org/llama.cpp lc
+          pip install --user cmake
+          ~/.local/bin/cmake -B lc/build -S lc -DGGML_NATIVE=OFF -DLLAMA_CURL=OFF
+          ~/.local/bin/cmake --build lc/build --config Release -j $(nproc)
+      - name: Start llama-server
+        run: |
+          lc/build/bin/llama-server -m qwen15b.gguf --host 127.0.0.1 --port 8031 -c 2048 -t $(nproc) > server.log 2>&1 &
+          for i in $(seq 1 60); do curl -s http://127.0.0.1:8031/health | grep -q ok && break; sleep 2; done
+          curl -s http://127.0.0.1:8031/health
+      - name: Run confirmation experiment
+        run: python3 scripts/run_confirm.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: confirm_arms
+          path: confirm_arms.json

@@ -1,0 +1,99 @@
+{
+ "experiment": "GSM8K_extension_pilot",
+ "design": {
+  "source": "GSM8K test",
+  "n": 60,
+  "seed": 20261206,
+  "scoring": "exact numeric match",
+  "arms": [
+   "C0",
+   "C3",
+   "C5",
+   "SR"
+  ],
+  "models": [
+   "grok_4_7",
+   "kimi_k3"
+  ]
+ },
+ "by_model": {
+  "grok": {
+   "C0": {
+    "n": 60,
+    "correct": 58,
+    "rate": 0.9666666666666667,
+    "mean_calls": 1.0
+   },
+   "C3": {
+    "n": 60,
+    "correct": 58,
+    "rate": 0.9666666666666667,
+    "mean_calls": 1.0166666666666666
+   },
+   "C5": {
+    "n": 60,
+    "correct": 58,
+    "rate": 0.9666666666666667,
+    "mean_calls": 1.0
+   },
+   "SR": {
+    "n": 60,
+    "correct": 58,
+    "rate": 0.9666666666666667,
+    "mean_calls": 2.0
+   }
+  },
+  "kimi": {
+   "C0": {
+    "n": 60,
+    "correct": 58,
+    "rate": 0.9666666666666667,
+    "mean_calls": 1.0
+   },
+   "C3": {
+    "n": 60,
+    "correct": 58,
+    "rate": 0.9666666666666667,
+    "mean_calls": 1.0
+   },
+   "C5": {
+    "n": 60,
+    "correct": 56,
+    "rate": 0.9333333333333333,
+    "mean_calls": 1.0333333333333334
+   },
+   "SR": {
+    "n": 60,
+    "correct": 58,
+    "rate": 0.9666666666666667,
+    "mean_calls": 2.0
+   }
+  }
+ },
+ "paired": {
+  "grok": {
+   "C5-C0": {
+    "n": 60,
+    "mean": 0.0,
+    "var": 0.0
+   },
+   "SR-C0": {
+    "n": 60,
+    "mean": 0.0,
+    "var": 0.0
+   }
+  },
+  "kimi": {
+   "C5-C0": {
+    "n": 60,
+    "mean": -0.03333333333333333,
+    "var": 0.0327683615819209
+   },
+   "SR-C0": {
+    "n": 60,
+    "mean": 0.0,
+    "var": 0.0
+   }
+  }
+ }
+}

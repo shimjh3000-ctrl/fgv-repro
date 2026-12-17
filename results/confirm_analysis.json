@@ -1,0 +1,49 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct GGUF q4_k_m",
+ "runtime": "llama.cpp llama-server (CPU, 2 cores)",
+ "sampling": "temperature 0.7, per-call seeds (resampling enabled)",
+ "n": 240,
+ "protocol": "post-hoc confirmatory abbreviated C0/C3/C5; GSM8K test first 240; temperature 0.7 with per-call seeds",
+ "arms": {
+  "C0": {
+   "correct": 129,
+   "rate": 0.5375,
+   "mean_calls": 1.0,
+   "held": 0
+  },
+  "C3": {
+   "correct": 123,
+   "rate": 0.5125,
+   "mean_calls": 1.1791666666666667,
+   "held": 0
+  },
+  "C5": {
+   "correct": 147,
+   "rate": 0.6125,
+   "mean_calls": 2.6083333333333334,
+   "held": 4
+  }
+ },
+ "contrasts": {
+  "C3-C0": {
+   "diff": -0.025,
+   "z": 0.548,
+   "p": 0.5834,
+   "cohens_h": -0.0501
+  },
+  "C5-C0": {
+   "diff": 0.075,
+   "z": -1.662,
+   "p": 0.0965,
+   "cohens_h": 0.1519
+  },
+  "C5-C3": {
+   "diff": 0.1,
+   "z": -2.208,
+   "p": 0.0272,
+   "cohens_h": 0.2019
+  }
+ },
+ "interpretation": "With stochastic resampling (temperature 0.7), the C5 pre-check + verification + retry pipeline raised accuracy over C0 in an open-weight 1.5B model, whereas the greedy smoke test (temperature 0) had shown no difference \u2014 consistent with the framework requiring regeneration to differ from the first attempt.",
+ "date": "2026-12-17"
+}

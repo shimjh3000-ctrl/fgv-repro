@@ -1,0 +1,27 @@
+{
+ "detection": {
+  "violations_detected": 202,
+  "violations_total": 202,
+  "wilson95": [
+   0.9813,
+   1
+  ]
+ },
+ "normal_unflagged": {
+  "correct_unflagged": 99,
+  "total_normal": 99,
+  "wilson95": [
+   0.9626,
+   1
+  ]
+ },
+ "combined": {
+  "correct": 301,
+  "total": 301,
+  "wilson95": [
+   0.9874,
+   1
+  ]
+ },
+ "source": "independent_auditor_reg24.json (round 24)"
+}

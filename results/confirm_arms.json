@@ -1,0 +1,5798 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct GGUF q4_k_m",
+ "runtime": "llama.cpp llama-server (CPU, 2 cores)",
+ "sampling": "temperature 0.7, per-call seeds (resampling enabled)",
+ "seed_base": 20261217,
+ "n": 240,
+ "protocol": "abbreviated C0/C3/C5 per GSM8K pilot logic; post-hoc confirmation (not preregistered)",
+ "arms": {
+  "C0": {
+   "n": 240,
+   "correct": 129,
+   "rate": 0.5375,
+   "mean_calls": 1.0,
+   "held": 0,
+   "items": [
+    {
+     "id": 0,
+     "answer": "18",
+     "gold": "18",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 1,
+     "answer": "3",
+     "gold": "3",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 2,
+     "answer": "120000",
+     "gold": "70000",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 3,
+     "answer": "540",
+     "gold": "540",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 4,
+     "answer": "0",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 5,
+     "answer": "0.00235093",
+     "gold": "64",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 6,
+     "answer": null,
+     "gold": "260",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 7,
+     "answer": null,
+     "gold": "160",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 8,
+     "answer": "4",
+     "gold": "45",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 9,
+     "answer": "460",
+     "gold": "460",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 10,
+     "answer": "366",
+     "gold": "366",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 11,
+     "answer": null,
+     "gold": "694",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 12,
+     "answer": "7.5",
+     "gold": "13",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 13,
+     "answer": "3",
+     "gold": "18",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 14,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 15,
+     "answer": "125",
+     "gold": "125",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 16,
+     "answer": "150",
+     "gold": "230",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 17,
+     "answer": "57500",
+     "gold": "57500",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 18,
+     "answer": "7",
+     "gold": "7",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 19,
+     "answer": null,
+     "gold": "6",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 20,
+     "answer": null,
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 21,
+     "answer": "2",
+     "gold": "14",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 22,
+     "answer": "7",
+     "gold": "7",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 23,
+     "answer": "8",
+     "gold": "8",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 24,
+     "answer": "26",
+     "gold": "26",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 25,
+     "answer": "2",
+     "gold": "2",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 26,
+     "answer": null,
+     "gold": "243",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 27,
+     "answer": null,
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 28,
+     "answer": "25",
+     "gold": "25",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 29,
+     "answer": "71000",
+     "gold": "104",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 30,
+     "answer": "109",
+     "gold": "109",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 31,
+     "answer": null,
+     "gold": "80",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 32,
+     "answer": "35",
+     "gold": "35",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 33,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 34,
+     "answer": null,
+     "gold": "23",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 35,
+     "answer": null,
+     "gold": "9",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 36,
+     "answer": "75",
+     "gold": "75",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 37,
+     "answer": "160",
+     "gold": "2",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 38,
+     "answer": null,
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 39,
+     "answer": "18",
+     "gold": "18",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 40,
+     "answer": "8",
+     "gold": "8",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 41,
+     "answer": null,
+     "gold": "200",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 42,
+     "answer": "26",
+     "gold": "26",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 43,
+     "answer": "48",
+     "gold": "48",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 44,
+     "answer": "-160.00",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 45,
+     "answer": "78",
+     "gold": "104",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 46,
+     "answer": "163",
+     "gold": "163",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 47,
+     "answer": null,
+     "gold": "800",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 48,
+     "answer": "8",
+     "gold": "8",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 49,
+     "answer": "30",
+     "gold": "30",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 50,
+     "answer": "294",
+     "gold": "294",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 51,
+     "answer": "3",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 52,
+     "answer": null,
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 53,
+     "answer": "40",
+     "gold": "40",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 54,
+     "answer": "47",
+     "gold": "40",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 55,
+     "answer": "14",
+     "gold": "14",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 56,
+     "answer": null,
+     "gold": "3",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 57,
+     "answer": null,
+     "gold": "83",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 58,
+     "answer": "50.00",
+     "gold": "57",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 59,
+     "answer": "187",
+     "gold": "187",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 60,
+     "answer": null,
+     "gold": "17",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 61,
+     "answer": "1430",
+     "gold": "1430",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 62,
+     "answer": "125",
+     "gold": "25000",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 63,
+     "answer": "1596",
+     "gold": "1596",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 64,
+     "answer": "300",
+     "gold": "300",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 65,
+     "answer": null,
+     "gold": "36",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 66,
+     "answer": "3",
+     "gold": "48",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 67,
+     "answer": "595",
+     "gold": "595",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 68,
+     "answer": "36",
+     "gold": "36",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 69,
+     "answer": null,
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 70,
+     "answer": "7425",
+     "gold": "7425",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 71,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 72,
+     "answer": "221",
+     "gold": "221",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 73,
+     "answer": "255",
+     "gold": "255",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 74,
+     "answer": "88",
+     "gold": "88",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 75,
+     "answer": null,
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 76,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 77,
+     "answer": "100",
+     "gold": "100",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 78,
+     "answer": null,
+     "gold": "6",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 79,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 80,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 81,
+     "answer": "17",
+     "gold": "17",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 82,
+     "answer": "623",
+     "gold": "623",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 83,
+     "answer": "600",
+     "gold": "600",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 84,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 85,
+     "answer": "44",
+     "gold": "44",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 86,
+     "answer": null,
+     "gold": "22",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 87,
+     "answer": null,
+     "gold": "9360",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 88,
+     "answer": "8000",
+     "gold": "8000",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 89,
+     "answer": "18",
+     "gold": "24",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 90,
+     "answer": "225",
+     "gold": "225",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 91,
+     "answer": "28",
+     "gold": "28",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 92,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 93,
+     "answer": null,
+     "gold": "36",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 94,
+     "answer": "348",
+     "gold": "348",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 95,
+     "answer": "40",
+     "gold": "40",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 96,
+     "answer": "3",
+     "gold": "3",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 97,
+     "answer": "12",
+     "gold": "12",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 98,
+     "answer": "20",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 99,
+     "answer": "58",
+     "gold": "58",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 100,
+     "answer": "175",
+     "gold": "175",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 101,
+     "answer": "7",
+     "gold": "6",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 102,
+     "answer": "12",
+     "gold": "26",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 103,
+     "answer": "140",
+     "gold": "140",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 104,
+     "answer": "500",
+     "gold": "500",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 105,
+     "answer": "20",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 106,
+     "answer": null,
+     "gold": "72",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 107,
+     "answer": null,
+     "gold": "3",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 108,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 109,
+     "answer": null,
+     "gold": "28",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 110,
+     "answer": "45",
+     "gold": "45",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 111,
+     "answer": null,
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 112,
+     "answer": "12",
+     "gold": "24",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 113,
+     "answer": "25",
+     "gold": "25",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 114,
+     "answer": "300",
+     "gold": "6",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 115,
+     "answer": "10",
+     "gold": "90",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 116,
+     "answer": "64.61538461538461",
+     "gold": "42",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 117,
+     "answer": "360",
+     "gold": "360",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 118,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 119,
+     "answer": "124800",
+     "gold": "95200",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 120,
+     "answer": "240",
+     "gold": "240",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 121,
+     "answer": null,
+     "gold": "27",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 122,
+     "answer": "27",
+     "gold": "48",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 123,
+     "answer": null,
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 124,
+     "answer": "40",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 125,
+     "answer": "15",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 126,
+     "answer": "82",
+     "gold": "82",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 127,
+     "answer": "120",
+     "gold": "120",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 128,
+     "answer": "880",
+     "gold": "880",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 129,
+     "answer": "10",
+     "gold": "10000",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 130,
+     "answer": null,
+     "gold": "30",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 131,
+     "answer": "940",
+     "gold": "940",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 132,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 133,
+     "answer": null,
+     "gold": "13",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 134,
+     "answer": null,
+     "gold": "720",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 135,
+     "answer": null,
+     "gold": "40",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 136,
+     "answer": "6",
+     "gold": "6",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 137,
+     "answer": null,
+     "gold": "29",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 138,
+     "answer": "0",
+     "gold": "105",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 139,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 140,
+     "answer": "80",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 141,
+     "answer": "400",
+     "gold": "400",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 142,
+     "answer": "140",
+     "gold": "140",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 143,
+     "answer": null,
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 144,
+     "answer": "20",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 145,
+     "answer": "400",
+     "gold": "4000",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 146,
+     "answer": null,
+     "gold": "2125",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 147,
+     "answer": "45",
+     "gold": "75",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 148,
+     "answer": "14",
+     "gold": "30",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 149,
+     "answer": null,
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 150,
+     "answer": "40",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 151,
+     "answer": "5.00",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 152,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 153,
+     "answer": null,
+     "gold": "48",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 154,
+     "answer": "272",
+     "gold": "272",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 155,
+     "answer": "12",
+     "gold": "280",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 156,
+     "answer": "1400",
+     "gold": "1400",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 157,
+     "answer": "5400",
+     "gold": "80",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 158,
+     "answer": "34",
+     "gold": "34",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 159,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 160,
+     "answer": null,
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 161,
+     "answer": "32",
+     "gold": "32",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 162,
+     "answer": null,
+     "gold": "92",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 163,
+     "answer": "28",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 164,
+     "answer": "-1135",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 165,
+     "answer": "1167",
+     "gold": "77",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 166,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 167,
+     "answer": "20",
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 168,
+     "answer": "18",
+     "gold": "18",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 169,
+     "answer": "120",
+     "gold": "120",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 170,
+     "answer": "150",
+     "gold": "150",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 171,
+     "answer": "1210",
+     "gold": "1210",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 172,
+     "answer": "43",
+     "gold": "51",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 173,
+     "answer": "1500",
+     "gold": "18000",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 174,
+     "answer": "60",
+     "gold": "95",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 175,
+     "answer": "6",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 176,
+     "answer": "60",
+     "gold": "100",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 177,
+     "answer": "350",
+     "gold": "350",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 178,
+     "answer": "122",
+     "gold": "122",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 179,
+     "answer": "130",
+     "gold": "130",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 180,
+     "answer": "0",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 181,
+     "answer": "5",
+     "gold": "160",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 182,
+     "answer": null,
+     "gold": "23",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 183,
+     "answer": "2",
+     "gold": "2",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 184,
+     "answer": "10",
+     "gold": "25",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 185,
+     "answer": "30",
+     "gold": "30",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 186,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 187,
+     "answer": null,
+     "gold": "106",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 188,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 189,
+     "answer": "34.00",
+     "gold": "34",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 190,
+     "answer": "360",
+     "gold": "360",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 191,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 192,
+     "answer": null,
+     "gold": "91",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 193,
+     "answer": null,
+     "gold": "24",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 194,
+     "answer": null,
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 195,
+     "answer": "12",
+     "gold": "12",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 196,
+     "answer": null,
+     "gold": "120",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 197,
+     "answer": "6277",
+     "gold": "6277",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 198,
+     "answer": "320",
+     "gold": "320",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 199,
+     "answer": null,
+     "gold": "7500",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 200,
+     "answer": "55",
+     "gold": "55",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 201,
+     "answer": "109000",
+     "gold": "114200",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 202,
+     "answer": "100",
+     "gold": "100",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 203,
+     "answer": "31",
+     "gold": "31",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 204,
+     "answer": null,
+     "gold": "98",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 205,
+     "answer": "93",
+     "gold": "98",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 206,
+     "answer": "860",
+     "gold": "860",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 207,
+     "answer": "2600",
+     "gold": "2600",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 208,
+     "answer": "76",
+     "gold": "76",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 209,
+     "answer": null,
+     "gold": "145",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 210,
+     "answer": "11",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 211,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 212,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 213,
+     "answer": "200",
+     "gold": "250",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 214,
+     "answer": "8",
+     "gold": "8",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 215,
+     "answer": "44.00",
+     "gold": "44",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 216,
+     "answer": "220",
+     "gold": "220",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 217,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 218,
+     "answer": "45",
+     "gold": "45",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 219,
+     "answer": "54",
+     "gold": "54",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 220,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 221,
+     "answer": null,
+     "gold": "90",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 222,
+     "answer": "140",
+     "gold": "140",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 223,
+     "answer": "20000",
+     "gold": "20000",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 224,
+     "answer": null,
+     "gold": "180",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 225,
+     "answer": null,
+     "gold": "9",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 226,
+     "answer": "42",
+     "gold": "33",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 227,
+     "answer": null,
+     "gold": "9",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 228,
+     "answer": null,
+     "gold": "1",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 229,
+     "answer": "21",
+     "gold": "21",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 230,
+     "answer": "276000",
+     "gold": "276000",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 231,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 232,
+     "answer": "75",
+     "gold": "75",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 233,
+     "answer": "12",
+     "gold": "12",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 234,
+     "answer": "14",
+     "gold": "21",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 235,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 236,
+     "answer": "31",
+     "gold": "31",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 237,
+     "answer": "90",
+     "gold": "90",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 238,
+     "answer": "68",
+     "gold": "68",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 239,
+     "answer": "280",
+     "gold": "280",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    }
+   ]
+  },
+  "C3": {
+   "n": 240,
+   "correct": 123,
+   "rate": 0.5125,
+   "mean_calls": 1.1791666666666667,
+   "held": 0,
+   "items": [
+    {
+     "id": 0,
+     "answer": "18",
+     "gold": "18",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 1,
+     "answer": "3",
+     "gold": "3",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 2,
+     "answer": "65000",
+     "gold": "70000",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 3,
+     "answer": null,
+     "gold": "540",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 4,
+     "answer": "140",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 5,
+     "answer": "14",
+     "gold": "64",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 6,
+     "answer": "260",
+     "gold": "260",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 7,
+     "answer": "60",
+     "gold": "160",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 8,
+     "answer": "4",
+     "gold": "45",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 9,
+     "answer": "460",
+     "gold": "460",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 10,
+     "answer": "366",
+     "gold": "366",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 11,
+     "answer": "694",
+     "gold": "694",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 12,
+     "answer": null,
+     "gold": "13",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 13,
+     "answer": "18",
+     "gold": "18",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 14,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 15,
+     "answer": "221",
+     "gold": "125",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 16,
+     "answer": "460",
+     "gold": "230",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 17,
+     "answer": "57500",
+     "gold": "57500",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 18,
+     "answer": null,
+     "gold": "7",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 19,
+     "answer": "12",
+     "gold": "6",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 20,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 21,
+     "answer": "8",
+     "gold": "14",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 22,
+     "answer": "7",
+     "gold": "7",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 23,
+     "answer": null,
+     "gold": "8",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 24,
+     "answer": "26",
+     "gold": "26",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 25,
+     "answer": "2",
+     "gold": "2",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 26,
+     "answer": "243",
+     "gold": "243",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 27,
+     "answer": "16",
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 28,
+     "answer": "25",
+     "gold": "25",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 29,
+     "answer": "94",
+     "gold": "104",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 30,
+     "answer": "109",
+     "gold": "109",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 31,
+     "answer": "80",
+     "gold": "80",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 32,
+     "answer": null,
+     "gold": "35",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 33,
+     "answer": null,
+     "gold": "70",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 34,
+     "answer": "23",
+     "gold": "23",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 35,
+     "answer": "5",
+     "gold": "9",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 36,
+     "answer": null,
+     "gold": "75",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 37,
+     "answer": "2",
+     "gold": "2",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 38,
+     "answer": "6",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 39,
+     "answer": "24",
+     "gold": "18",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 40,
+     "answer": "8",
+     "gold": "8",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 41,
+     "answer": "200",
+     "gold": "200",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 42,
+     "answer": null,
+     "gold": "26",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 43,
+     "answer": "0",
+     "gold": "48",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 44,
+     "answer": "-160",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 45,
+     "answer": "104",
+     "gold": "104",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 46,
+     "answer": "323",
+     "gold": "163",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 47,
+     "answer": "350",
+     "gold": "800",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 48,
+     "answer": "8",
+     "gold": "8",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 49,
+     "answer": "30",
+     "gold": "30",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 50,
+     "answer": "294",
+     "gold": "294",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 51,
+     "answer": "0.8",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 52,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 53,
+     "answer": "40",
+     "gold": "40",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 54,
+     "answer": "40",
+     "gold": "40",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 55,
+     "answer": "14",
+     "gold": "14",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 56,
+     "answer": "3",
+     "gold": "3",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 57,
+     "answer": "83",
+     "gold": "83",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 58,
+     "answer": "58.75",
+     "gold": "57",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 59,
+     "answer": "187",
+     "gold": "187",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 60,
+     "answer": "19",
+     "gold": "17",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 61,
+     "answer": "1430",
+     "gold": "1430",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 62,
+     "answer": "51250",
+     "gold": "25000",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 63,
+     "answer": "966",
+     "gold": "1596",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 64,
+     "answer": "150",
+     "gold": "300",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 65,
+     "answer": "52",
+     "gold": "36",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 66,
+     "answer": "24",
+     "gold": "48",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 67,
+     "answer": "595",
+     "gold": "595",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 68,
+     "answer": null,
+     "gold": "36",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 69,
+     "answer": "140",
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 70,
+     "answer": "7425",
+     "gold": "7425",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 71,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 72,
+     "answer": "221",
+     "gold": "221",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 73,
+     "answer": "3",
+     "gold": "255",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 74,
+     "answer": "17",
+     "gold": "88",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 75,
+     "answer": "7.5",
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 76,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 77,
+     "answer": "100",
+     "gold": "100",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 78,
+     "answer": null,
+     "gold": "6",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 79,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 80,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 81,
+     "answer": null,
+     "gold": "17",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 82,
+     "answer": "623",
+     "gold": "623",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 83,
+     "answer": "600",
+     "gold": "600",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 84,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 85,
+     "answer": "44",
+     "gold": "44",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 86,
+     "answer": "66",
+     "gold": "22",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 87,
+     "answer": "798.60",
+     "gold": "9360",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 88,
+     "answer": "8000",
+     "gold": "8000",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 89,
+     "answer": "18",
+     "gold": "24",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 90,
+     "answer": "225",
+     "gold": "225",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 91,
+     "answer": "28",
+     "gold": "28",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 92,
+     "answer": "5",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 93,
+     "answer": "36.0",
+     "gold": "36",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 94,
+     "answer": "358",
+     "gold": "348",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 95,
+     "answer": "44",
+     "gold": "40",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 96,
+     "answer": "3",
+     "gold": "3",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 97,
+     "answer": "18",
+     "gold": "12",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 98,
+     "answer": "15",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 99,
+     "answer": "58",
+     "gold": "58",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 100,
+     "answer": "175",
+     "gold": "175",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 101,
+     "answer": null,
+     "gold": "6",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 102,
+     "answer": "8",
+     "gold": "26",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 103,
+     "answer": null,
+     "gold": "140",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 104,
+     "answer": null,
+     "gold": "500",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 105,
+     "answer": null,
+     "gold": "20",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 106,
+     "answer": "360",
+     "gold": "72",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 107,
+     "answer": "2",
+     "gold": "3",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 108,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 109,
+     "answer": "28.00",
+     "gold": "28",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 110,
+     "answer": "45",
+     "gold": "45",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 111,
+     "answer": "0.0084",
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 112,
+     "answer": "24",
+     "gold": "24",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 113,
+     "answer": "25",
+     "gold": "25",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 114,
+     "answer": "6",
+     "gold": "6",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 115,
+     "answer": "5",
+     "gold": "90",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 116,
+     "answer": "1",
+     "gold": "42",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 117,
+     "answer": "360",
+     "gold": "360",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 118,
+     "answer": "6",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 119,
+     "answer": null,
+     "gold": "95200",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 120,
+     "answer": "240",
+     "gold": "240",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 121,
+     "answer": "27",
+     "gold": "27",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 122,
+     "answer": "55",
+     "gold": "48",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 123,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 124,
+     "answer": "40",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 125,
+     "answer": "4",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 126,
+     "answer": "82",
+     "gold": "82",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 127,
+     "answer": "120",
+     "gold": "120",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 128,
+     "answer": "880",
+     "gold": "880",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 129,
+     "answer": "2900000",
+     "gold": "10000",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 130,
+     "answer": "30",
+     "gold": "30",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 131,
+     "answer": "940",
+     "gold": "940",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 132,
+     "answer": "36",
+     "gold": "60",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 133,
+     "answer": "13",
+     "gold": "13",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 134,
+     "answer": "720",
+     "gold": "720",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 135,
+     "answer": null,
+     "gold": "40",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 136,
+     "answer": null,
+     "gold": "6",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 137,
+     "answer": "29.00",
+     "gold": "29",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 138,
+     "answer": "105",
+     "gold": "105",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 139,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 140,
+     "answer": "20",
+     "gold": "20",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 141,
+     "answer": "400",
+     "gold": "400",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 142,
+     "answer": "140",
+     "gold": "140",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 143,
+     "answer": "12.10",
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 144,
+     "answer": "20",
+     "gold": "20",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 145,
+     "answer": "4000",
+     "gold": "4000",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 146,
+     "answer": "2375",
+     "gold": "2125",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 147,
+     "answer": "60",
+     "gold": "75",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 148,
+     "answer": "30",
+     "gold": "30",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 149,
+     "answer": null,
+     "gold": "16",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 150,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 151,
+     "answer": "0.25",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 152,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 153,
+     "answer": "0",
+     "gold": "48",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 154,
+     "answer": null,
+     "gold": "272",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 155,
+     "answer": "172",
+     "gold": "280",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 156,
+     "answer": "2",
+     "gold": "1400",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 157,
+     "answer": null,
+     "gold": "80",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 158,
+     "answer": "34",
+     "gold": "34",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 159,
+     "answer": "3",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 160,
+     "answer": "16",
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 161,
+     "answer": "32",
+     "gold": "32",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 162,
+     "answer": "20",
+     "gold": "92",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 163,
+     "answer": "17",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 164,
+     "answer": "195",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 165,
+     "answer": "80",
+     "gold": "77",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 166,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 167,
+     "answer": "16",
+     "gold": "16",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 168,
+     "answer": "26",
+     "gold": "18",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 169,
+     "answer": null,
+     "gold": "120",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 170,
+     "answer": "150",
+     "gold": "150",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 171,
+     "answer": "1210",
+     "gold": "1210",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 172,
+     "answer": null,
+     "gold": "51",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 173,
+     "answer": "18000",
+     "gold": "18000",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 174,
+     "answer": "5",
+     "gold": "95",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 175,
+     "answer": "20",
+     "gold": "15",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 176,
+     "answer": "100",
+     "gold": "100",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 177,
+     "answer": "1000",
+     "gold": "350",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 178,
+     "answer": "122",
+     "gold": "122",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 179,
+     "answer": "130",
+     "gold": "130",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 180,
+     "answer": null,
+     "gold": "20",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 181,
+     "answer": "160",
+     "gold": "160",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 182,
+     "answer": "22",
+     "gold": "23",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 183,
+     "answer": "26",
+     "gold": "2",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 184,
+     "answer": "3",
+     "gold": "25",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 185,
+     "answer": "30",
+     "gold": "30",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 186,
+     "answer": "18",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 187,
+     "answer": "3",
+     "gold": "106",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 188,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 189,
+     "answer": "34.00",
+     "gold": "34",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 190,
+     "answer": "120",
+     "gold": "360",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 191,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 192,
+     "answer": "10",
+     "gold": "91",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 193,
+     "answer": null,
+     "gold": "24",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 194,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 195,
+     "answer": "12.00",
+     "gold": "12",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 196,
+     "answer": null,
+     "gold": "120",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 197,
+     "answer": null,
+     "gold": "6277",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 198,
+     "answer": "320",
+     "gold": "320",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 199,
+     "answer": "7500",
+     "gold": "7500",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 200,
+     "answer": "55",
+     "gold": "55",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 201,
+     "answer": "109200",
+     "gold": "114200",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 202,
+     "answer": "100",
+     "gold": "100",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 203,
+     "answer": "31",
+     "gold": "31",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 204,
+     "answer": "98",
+     "gold": "98",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 205,
+     "answer": "93",
+     "gold": "98",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 206,
+     "answer": "760",
+     "gold": "860",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 207,
+     "answer": "2600",
+     "gold": "2600",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 208,
+     "answer": "76",
+     "gold": "76",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 209,
+     "answer": null,
+     "gold": "145",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 210,
+     "answer": "8",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 211,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 212,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 213,
+     "answer": "250",
+     "gold": "250",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 214,
+     "answer": "3",
+     "gold": "8",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 215,
+     "answer": "44",
+     "gold": "44",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 216,
+     "answer": "180",
+     "gold": "220",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 217,
+     "answer": null,
+     "gold": "15",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 218,
+     "answer": "36",
+     "gold": "45",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 219,
+     "answer": "132",
+     "gold": "54",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 220,
+     "answer": null,
+     "gold": "70",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 221,
+     "answer": "90",
+     "gold": "90",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 222,
+     "answer": "140",
+     "gold": "140",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 223,
+     "answer": "20000",
+     "gold": "20000",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 224,
+     "answer": "180",
+     "gold": "180",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 225,
+     "answer": null,
+     "gold": "9",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 226,
+     "answer": "42",
+     "gold": "33",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 227,
+     "answer": "19.00",
+     "gold": "9",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 228,
+     "answer": "1",
+     "gold": "1",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 229,
+     "answer": null,
+     "gold": "21",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 230,
+     "answer": null,
+     "gold": "276000",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 231,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 232,
+     "answer": "75",
+     "gold": "75",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 233,
+     "answer": "12",
+     "gold": "12",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 234,
+     "answer": "21",
+     "gold": "21",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 235,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 236,
+     "answer": null,
+     "gold": "31",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 237,
+     "answer": "90",
+     "gold": "90",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    },
+    {
+     "id": 238,
+     "answer": "78",
+     "gold": "68",
+     "held": false,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 239,
+     "answer": "280",
+     "gold": "280",
+     "held": false,
+     "attempts": 1,
+     "correct": true
+    }
+   ]
+  },
+  "C5": {
+   "n": 240,
+   "correct": 147,
+   "rate": 0.6125,
+   "mean_calls": 2.6083333333333334,
+   "held": 4,
+   "items": [
+    {
+     "id": 0,
+     "answer": "18",
+     "gold": "18",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 1,
+     "answer": "3",
+     "gold": "3",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 2,
+     "answer": "70000",
+     "gold": "70000",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 3,
+     "answer": "540",
+     "gold": "540",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 4,
+     "answer": "6",
+     "gold": "20",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 5,
+     "answer": "64",
+     "gold": "64",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 6,
+     "answer": "260",
+     "gold": "260",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 7,
+     "answer": "80",
+     "gold": "160",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 8,
+     "answer": "335",
+     "gold": "45",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 9,
+     "answer": "460",
+     "gold": "460",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 10,
+     "answer": "366",
+     "gold": "366",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 11,
+     "answer": "694",
+     "gold": "694",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 12,
+     "answer": null,
+     "gold": "13",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 13,
+     "answer": "5",
+     "gold": "18",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 14,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 15,
+     "answer": "125",
+     "gold": "125",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 16,
+     "answer": "230",
+     "gold": "230",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 17,
+     "answer": "57500",
+     "gold": "57500",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 18,
+     "answer": "7",
+     "gold": "7",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 19,
+     "answer": "6",
+     "gold": "6",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 20,
+     "answer": "14.67",
+     "gold": "15",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 21,
+     "answer": "2",
+     "gold": "14",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 22,
+     "answer": "7",
+     "gold": "7",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 23,
+     "answer": null,
+     "gold": "8",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 24,
+     "answer": "26",
+     "gold": "26",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 25,
+     "answer": "2",
+     "gold": "2",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 26,
+     "answer": "243.00",
+     "gold": "243",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 27,
+     "answer": "16",
+     "gold": "16",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 28,
+     "answer": "5",
+     "gold": "25",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 29,
+     "answer": "104",
+     "gold": "104",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 30,
+     "answer": "109",
+     "gold": "109",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 31,
+     "answer": "80",
+     "gold": "80",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 32,
+     "answer": "35",
+     "gold": "35",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 33,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 34,
+     "answer": "23",
+     "gold": "23",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 35,
+     "answer": "24",
+     "gold": "9",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 36,
+     "answer": "75",
+     "gold": "75",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 37,
+     "answer": "12",
+     "gold": "2",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 38,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 39,
+     "answer": "15",
+     "gold": "18",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 40,
+     "answer": "8",
+     "gold": "8",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 41,
+     "answer": "200",
+     "gold": "200",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 42,
+     "answer": "26",
+     "gold": "26",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 43,
+     "answer": "4",
+     "gold": "48",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 44,
+     "answer": "30",
+     "gold": "20",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 45,
+     "answer": "104",
+     "gold": "104",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 46,
+     "answer": "4",
+     "gold": "163",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 47,
+     "answer": "800",
+     "gold": "800",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 48,
+     "answer": "8",
+     "gold": "8",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 49,
+     "answer": null,
+     "gold": "30",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 50,
+     "answer": "88200",
+     "gold": "294",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 51,
+     "answer": "15",
+     "gold": "5",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 52,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 53,
+     "answer": "480",
+     "gold": "40",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 54,
+     "answer": "55",
+     "gold": "40",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 55,
+     "answer": "14",
+     "gold": "14",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 56,
+     "answer": "3",
+     "gold": "3",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 57,
+     "answer": null,
+     "gold": "83",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 58,
+     "answer": "57.00",
+     "gold": "57",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 59,
+     "answer": "187",
+     "gold": "187",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 60,
+     "answer": "18",
+     "gold": "17",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 61,
+     "answer": "1433",
+     "gold": "1430",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 62,
+     "answer": null,
+     "gold": "25000",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 63,
+     "answer": "266",
+     "gold": "1596",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 64,
+     "answer": "300",
+     "gold": "300",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 65,
+     "answer": "36",
+     "gold": "36",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 66,
+     "answer": "44",
+     "gold": "48",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 67,
+     "answer": "595",
+     "gold": "595",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 68,
+     "answer": "24",
+     "gold": "36",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 69,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 70,
+     "answer": "7425",
+     "gold": "7425",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 71,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 72,
+     "answer": "221",
+     "gold": "221",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 73,
+     "answer": "255",
+     "gold": "255",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 74,
+     "answer": "88",
+     "gold": "88",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 75,
+     "answer": "7.5",
+     "gold": "60",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 76,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 77,
+     "answer": "100",
+     "gold": "100",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 78,
+     "answer": "6",
+     "gold": "6",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 79,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 80,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 81,
+     "answer": "17",
+     "gold": "17",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 82,
+     "answer": "623",
+     "gold": "623",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 83,
+     "answer": "600",
+     "gold": "600",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 84,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 85,
+     "answer": "484",
+     "gold": "44",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 86,
+     "answer": null,
+     "gold": "22",
+     "held": true,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 87,
+     "answer": null,
+     "gold": "9360",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 88,
+     "answer": "8000",
+     "gold": "8000",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 89,
+     "answer": "18",
+     "gold": "24",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 90,
+     "answer": "225",
+     "gold": "225",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 91,
+     "answer": null,
+     "gold": "28",
+     "held": true,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 92,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 93,
+     "answer": "36",
+     "gold": "36",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 94,
+     "answer": "348",
+     "gold": "348",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 95,
+     "answer": "120",
+     "gold": "40",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 96,
+     "answer": "3",
+     "gold": "3",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 97,
+     "answer": "6",
+     "gold": "12",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 98,
+     "answer": null,
+     "gold": "5",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 99,
+     "answer": "40",
+     "gold": "58",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 100,
+     "answer": "175",
+     "gold": "175",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 101,
+     "answer": null,
+     "gold": "6",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 102,
+     "answer": null,
+     "gold": "26",
+     "held": true,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 103,
+     "answer": "140",
+     "gold": "140",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 104,
+     "answer": "500",
+     "gold": "500",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 105,
+     "answer": null,
+     "gold": "20",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 106,
+     "answer": "336",
+     "gold": "72",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 107,
+     "answer": "30",
+     "gold": "3",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 108,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 109,
+     "answer": "28.00",
+     "gold": "28",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 110,
+     "answer": null,
+     "gold": "45",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 111,
+     "answer": null,
+     "gold": "16",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 112,
+     "answer": "24",
+     "gold": "24",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 113,
+     "answer": "25",
+     "gold": "25",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 114,
+     "answer": null,
+     "gold": "6",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 115,
+     "answer": null,
+     "gold": "90",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 116,
+     "answer": "42",
+     "gold": "42",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 117,
+     "answer": "360",
+     "gold": "360",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 118,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 119,
+     "answer": "430",
+     "gold": "95200",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 120,
+     "answer": "240",
+     "gold": "240",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 121,
+     "answer": "27",
+     "gold": "27",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 122,
+     "answer": "40",
+     "gold": "48",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 123,
+     "answer": "7",
+     "gold": "50",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 124,
+     "answer": "3",
+     "gold": "10",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 125,
+     "answer": null,
+     "gold": "10",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 126,
+     "answer": "82",
+     "gold": "82",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 127,
+     "answer": "120",
+     "gold": "120",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 128,
+     "answer": null,
+     "gold": "880",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 129,
+     "answer": "30000",
+     "gold": "10000",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 130,
+     "answer": "30",
+     "gold": "30",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 131,
+     "answer": null,
+     "gold": "940",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 132,
+     "answer": "60",
+     "gold": "60",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 133,
+     "answer": "13",
+     "gold": "13",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 134,
+     "answer": "720",
+     "gold": "720",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 135,
+     "answer": "40",
+     "gold": "40",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 136,
+     "answer": "6",
+     "gold": "6",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 137,
+     "answer": "29.00",
+     "gold": "29",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 138,
+     "answer": null,
+     "gold": "105",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 139,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 140,
+     "answer": null,
+     "gold": "20",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 141,
+     "answer": "700",
+     "gold": "400",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 142,
+     "answer": null,
+     "gold": "140",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 143,
+     "answer": "16.5",
+     "gold": "16",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 144,
+     "answer": "20",
+     "gold": "20",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 145,
+     "answer": "4000",
+     "gold": "4000",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 146,
+     "answer": "2125",
+     "gold": "2125",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 147,
+     "answer": "45",
+     "gold": "75",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 148,
+     "answer": null,
+     "gold": "30",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 149,
+     "answer": "16",
+     "gold": "16",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 150,
+     "answer": null,
+     "gold": "4",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 151,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 152,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 153,
+     "answer": null,
+     "gold": "48",
+     "held": true,
+     "attempts": 1,
+     "correct": false
+    },
+    {
+     "id": 154,
+     "answer": "272",
+     "gold": "272",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 155,
+     "answer": null,
+     "gold": "280",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 156,
+     "answer": "1400",
+     "gold": "1400",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 157,
+     "answer": "40",
+     "gold": "80",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 158,
+     "answer": "34",
+     "gold": "34",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 159,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 160,
+     "answer": "16",
+     "gold": "16",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 161,
+     "answer": "60",
+     "gold": "32",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 162,
+     "answer": "86.000339",
+     "gold": "92",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 163,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 164,
+     "answer": "-15",
+     "gold": "15",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 165,
+     "answer": "77",
+     "gold": "77",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 166,
+     "answer": "15",
+     "gold": "5",
+     "held": false,
+     "attempts": 2,
+     "correct": false
+    },
+    {
+     "id": 167,
+     "answer": "16",
+     "gold": "16",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 168,
+     "answer": null,
+     "gold": "18",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 169,
+     "answer": "120",
+     "gold": "120",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 170,
+     "answer": "150",
+     "gold": "150",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 171,
+     "answer": "1210",
+     "gold": "1210",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 172,
+     "answer": "51",
+     "gold": "51",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 173,
+     "answer": "18000",
+     "gold": "18000",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 174,
+     "answer": "95",
+     "gold": "95",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 175,
+     "answer": "5",
+     "gold": "15",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 176,
+     "answer": null,
+     "gold": "100",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 177,
+     "answer": "350",
+     "gold": "350",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 178,
+     "answer": "122",
+     "gold": "122",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 179,
+     "answer": "130",
+     "gold": "130",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 180,
+     "answer": "20",
+     "gold": "20",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 181,
+     "answer": "5",
+     "gold": "160",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 182,
+     "answer": "30",
+     "gold": "23",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 183,
+     "answer": "2",
+     "gold": "2",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 184,
+     "answer": "25",
+     "gold": "25",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 185,
+     "answer": "30",
+     "gold": "30",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 186,
+     "answer": null,
+     "gold": "5",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 187,
+     "answer": "100.50",
+     "gold": "106",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 188,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 189,
+     "answer": "61",
+     "gold": "34",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 190,
+     "answer": null,
+     "gold": "360",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 191,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 192,
+     "answer": null,
+     "gold": "91",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 193,
+     "answer": "24",
+     "gold": "24",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 194,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 195,
+     "answer": "12",
+     "gold": "12",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 196,
+     "answer": "120",
+     "gold": "120",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 197,
+     "answer": "6277",
+     "gold": "6277",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 198,
+     "answer": "320",
+     "gold": "320",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 199,
+     "answer": "10000",
+     "gold": "7500",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 200,
+     "answer": "55",
+     "gold": "55",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 201,
+     "answer": "7100",
+     "gold": "114200",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 202,
+     "answer": null,
+     "gold": "100",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 203,
+     "answer": "31",
+     "gold": "31",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 204,
+     "answer": "100",
+     "gold": "98",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 205,
+     "answer": "110",
+     "gold": "98",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 206,
+     "answer": "860",
+     "gold": "860",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 207,
+     "answer": "2600",
+     "gold": "2600",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 208,
+     "answer": "76",
+     "gold": "76",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 209,
+     "answer": "240",
+     "gold": "145",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 210,
+     "answer": "15",
+     "gold": "10",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 211,
+     "answer": "4",
+     "gold": "4",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 212,
+     "answer": "5",
+     "gold": "5",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 213,
+     "answer": "250",
+     "gold": "250",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 214,
+     "answer": "2",
+     "gold": "8",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 215,
+     "answer": "44",
+     "gold": "44",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 216,
+     "answer": "160",
+     "gold": "220",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 217,
+     "answer": "15",
+     "gold": "15",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 218,
+     "answer": "7",
+     "gold": "45",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 219,
+     "answer": "54",
+     "gold": "54",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 220,
+     "answer": "70",
+     "gold": "70",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 221,
+     "answer": "90",
+     "gold": "90",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 222,
+     "answer": "140",
+     "gold": "140",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 223,
+     "answer": "20000",
+     "gold": "20000",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 224,
+     "answer": "180",
+     "gold": "180",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 225,
+     "answer": "9",
+     "gold": "9",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 226,
+     "answer": "33",
+     "gold": "33",
+     "held": false,
+     "attempts": 3,
+     "correct": true
+    },
+    {
+     "id": 227,
+     "answer": null,
+     "gold": "9",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 228,
+     "answer": "1",
+     "gold": "1",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 229,
+     "answer": "21",
+     "gold": "21",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 230,
+     "answer": "276000",
+     "gold": "276000",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 231,
+     "answer": "50",
+     "gold": "50",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 232,
+     "answer": "75",
+     "gold": "75",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 233,
+     "answer": "12",
+     "gold": "12",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 234,
+     "answer": "14",
+     "gold": "21",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 235,
+     "answer": "10",
+     "gold": "10",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 236,
+     "answer": "30",
+     "gold": "31",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 237,
+     "answer": null,
+     "gold": "90",
+     "held": false,
+     "attempts": 3,
+     "correct": false
+    },
+    {
+     "id": 238,
+     "answer": "68",
+     "gold": "68",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    },
+    {
+     "id": 239,
+     "answer": "280",
+     "gold": "280",
+     "held": false,
+     "attempts": 2,
+     "correct": true
+    }
+   ]
+  }
+ },
+ "wall_seconds_c5": 10250.5
+}

@@ -1,0 +1,10 @@
+{
+ "experiment": "open-weight confirmatory run ingest (post-hoc)",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct GGUF q4_k_m",
+ "n": 240,
+ "events": 3,
+ "occurrences": 720,
+ "chain_head": "d960896494e9192b94d555d6c029aba471246d2b72390e02a23c1264540fb979",
+ "tamper_check_note": "any single occurrence byte change breaks subsequent chain hashes",
+ "store_version": "v2-indexed"
+}

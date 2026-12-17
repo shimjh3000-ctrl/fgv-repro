@@ -1,0 +1,126 @@
+{
+ "family": "Preregistered condition comparisons (two-proportion z, two-sided; BH-FDR)",
+ "rows": [
+  {
+   "run": "pilot7 (gpt_6_luna)",
+   "comparison": "C3-C0",
+   "p1": 0.5875,
+   "p2": 0.745,
+   "diff": 0.15749999999999997,
+   "cohens_h": 0.3362,
+   "p": 0.0,
+   "p_bh": 0
+  },
+  {
+   "run": "pilot7 (gpt_6_luna)",
+   "comparison": "C5-C3",
+   "p1": 0.745,
+   "p2": 0.75,
+   "diff": 0.0050000000000000044,
+   "cohens_h": 0.0115,
+   "p": 0.8707,
+   "p_bh": 1.0
+  },
+  {
+   "run": "pilot7m4 (Claude run 1)",
+   "comparison": "C3-C0",
+   "p1": 0.3,
+   "p2": 0.7475,
+   "diff": 0.44750000000000006,
+   "cohens_h": 0.9294,
+   "p": 0.0,
+   "p_bh": 0
+  },
+  {
+   "run": "pilot7m4 (Claude run 1)",
+   "comparison": "C5-C3",
+   "p1": 0.7475,
+   "p2": 0.7475,
+   "diff": 0.0,
+   "cohens_h": 0.0,
+   "p": 1.0,
+   "p_bh": 1.0
+  },
+  {
+   "run": "pilot7m5 (Claude run 2)",
+   "comparison": "C3-C0",
+   "p1": 0.575,
+   "p2": 0.7375,
+   "diff": 0.1625000000000001,
+   "cohens_h": 0.3444,
+   "p": 0.0,
+   "p_bh": 0
+  },
+  {
+   "run": "pilot7m5 (Claude run 2)",
+   "comparison": "C5-C3",
+   "p1": 0.7375,
+   "p2": 0.7375,
+   "diff": 0.0,
+   "cohens_h": 0.0,
+   "p": 1.0,
+   "p_bh": 1.0
+  },
+  {
+   "run": "reg24 (grok_4_7)",
+   "comparison": "C3-C0",
+   "p1": 0.7379166666666667,
+   "p2": 0.75,
+   "diff": 0.012083333333333335,
+   "cohens_h": 0.0277,
+   "p": 0.3375,
+   "p_bh": 0.81
+  },
+  {
+   "run": "reg24 (grok_4_7)",
+   "comparison": "C5-C3",
+   "p1": 0.75,
+   "p2": 0.75,
+   "diff": 0.0,
+   "cohens_h": 0.0,
+   "p": 1.0,
+   "p_bh": 1.0
+  },
+  {
+   "run": "reg24 (gpt_6_2_astra)",
+   "comparison": "C3-C0",
+   "p1": 0.7333333333333333,
+   "p2": 0.75,
+   "diff": 0.01666666666666672,
+   "cohens_h": 0.0381,
+   "p": 0.1872,
+   "p_bh": 0.5616
+  },
+  {
+   "run": "reg24 (gpt_6_2_astra)",
+   "comparison": "C5-C3",
+   "p1": 0.75,
+   "p2": 0.75,
+   "diff": 0.0,
+   "cohens_h": 0.0,
+   "p": 1.0,
+   "p_bh": 1.0
+  },
+  {
+   "run": "reg24 (kimi_k3)",
+   "comparison": "C3-C0",
+   "p1": 0.75,
+   "p2": 0.75,
+   "diff": 0.0,
+   "cohens_h": 0.0,
+   "p": 1.0,
+   "p_bh": 1.0
+  },
+  {
+   "run": "reg24 (kimi_k3)",
+   "comparison": "C5-C3",
+   "p1": 0.75,
+   "p2": 0.75,
+   "diff": 0.0,
+   "cohens_h": 0.0,
+   "p": 1.0,
+   "p_bh": 1.0
+  }
+ ],
+ "note": "Correct responses provided / total per condition; reg24 rates from reg24 pilot results."
+}
