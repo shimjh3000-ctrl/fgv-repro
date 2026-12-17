@@ -31,3 +31,7 @@ python3 scripts/run_confirm.py
 - `scripts/run_confirm.py` — experiment runner (llama.cpp server, OpenAI-compatible endpoint)
 - `experiments/gsm8k_ext/` — problem set, gold answers, prior GSM8K extension outputs
 - `results/` — analysis outputs (FDR/effect sizes, detection Wilson CIs) and `confirm_arms.json` (this run)
+
+## v1.0.1
+- Trigger release for Zenodo GitHub archiving.
+- Contents identical to v1.0.0 (open-weight confirmatory run, Qwen2.5-1.5B, GSM8K 240 items, C0/C3/C5).
